@@ -3,13 +3,12 @@
  "estado_indicadores": "ok",
  "estado_donchian": "ok",
  "errores": [],
- "calculado_utc": "2026-12-27T17:33:55Z",
+ "calculado_utc": "2026-12-27T18:44:16Z",
  "fuente": "Binance BTCUSDT",
  "indicadores": {
-  "ultima_vela_utc": "2026-12-27T16:00:00Z",
+  "ultima_vela_utc": "2026-12-27T17:00:00Z",
   "mantener_btc_pct": null,
   "velas": [
-   {"abre_utc": "2026-12-22T17:00:00Z", "maximo": 45372.45, "minimo": 44952.53, "cierre": 45065.7, "rocwma": -0.62, "color": "rojo", "k": 51.2, "d": 55.6, "ema50": 45497.7, "ema200": 46039.2, "nivel2": "venta", "nivel3": "venta"},
    {"abre_utc": "2026-12-22T18:00:00Z", "maximo": 45337.07, "minimo": 45002.94, "cierre": 45313.47, "rocwma": -0.57, "color": "rojo", "k": 50.3, "d": 54.1, "ema50": 45490.4, "ema200": 46031.9, "nivel2": "venta", "nivel3": "venta"},
    {"abre_utc": "2026-12-22T19:00:00Z", "maximo": 45570.0, "minimo": 45183.53, "cierre": 45443.09, "rocwma": -0.37, "color": "rojo", "k": 60.2, "d": 53.9, "ema50": 45488.6, "ema200": 46026.1, "nivel2": "sin_acuerdo", "nivel3": "venta"},
    {"abre_utc": "2026-12-22T20:00:00Z", "maximo": 47093.33, "minimo": 45424.73, "cierre": 47054.6, "rocwma": 1.32, "color": "verde", "k": 82.1, "d": 64.2, "ema50": 45550.0, "ema200": 46036.3, "nivel2": "compra", "nivel3": "venta"},
@@ -90,8 +89,8 @@
    {"abre_utc": "2026-12-25T23:00:00Z", "maximo": 50107.55, "minimo": 49843.17, "cierre": 49907.12, "rocwma": 1.07, "color": "verde", "k": 38.4, "d": 25.6, "ema50": 48977.3, "ema200": 47384.3, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T00:00:00Z", "maximo": 50044.73, "minimo": 49683.35, "cierre": 49914.87, "rocwma": 1.02, "color": "verde", "k": 41.3, "d": 35.1, "ema50": 49014.0, "ema200": 47409.5, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T01:00:00Z", "maximo": 50087.53, "minimo": 49793.65, "cierre": 50013.41, "rocwma": 1.06, "color": "verde", "k": 46.1, "d": 41.9, "ema50": 49053.2, "ema200": 47435.4, "nivel2": "compra", "nivel3": "compra"},
-   {"abre_utc": "2026-12-26T02:00:00Z", "maximo": 50143.45, "minimo": 49453.29, "cierre": 49530.91, "rocwma": 0.81, "color": "verde", "k": 33.2, "d": 40.2, "ema50": 49071.9, "ema200": 47456.3, "nivel2": "sin_acuerdo", "nivel3": "compra"},
-   {"abre_utc": "2026-12-26T03:00:00Z", "maximo": 49621.32, "minimo": 48867.83, "cierre": 49024.12, "rocwma": 0.39, "color": "verde", "k": 18.9, "d": 32.7, "ema50": 49070.1, "ema200": 47471.9, "nivel2": "sin_acuerdo", "nivel3": "compra"},
+   {"abre_utc": "2026-12-26T02:00:00Z", "maximo": 50143.45, "minimo": 49453.29, "cierre": 49530.91, "rocwma": 0.81, "color": "verde", "k": 33.2, "d": 40.2, "ema50": 49071.9, "ema200": 47456.2, "nivel2": "sin_acuerdo", "nivel3": "compra"},
+   {"abre_utc": "2026-12-26T03:00:00Z", "maximo": 49621.32, "minimo": 48867.83, "cierre": 49024.12, "rocwma": 0.39, "color": "verde", "k": 18.9, "d": 32.7, "ema50": 49070.1, "ema200": 47471.8, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T04:00:00Z", "maximo": 49110.0, "minimo": 48741.45, "cierre": 49087.78, "rocwma": 0.12, "color": "verde", "k": 2.3, "d": 18.1, "ema50": 49070.8, "ema200": 47487.9, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T05:00:00Z", "maximo": 49140.53, "minimo": 48922.03, "cierre": 49002.79, "rocwma": -0.02, "color": "verde", "k": 2.3, "d": 7.8, "ema50": 49068.1, "ema200": 47503.0, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T06:00:00Z", "maximo": 49064.86, "minimo": 48917.31, "cierre": 48976.05, "rocwma": -0.14, "color": "verde", "k": 2.3, "d": 2.3, "ema50": 49064.5, "ema200": 47517.7, "nivel2": "compra", "nivel3": "compra"},
@@ -106,7 +105,7 @@
    {"abre_utc": "2026-12-26T15:00:00Z", "maximo": 49461.95, "minimo": 49304.16, "cierre": 49379.53, "rocwma": 0.13, "color": "verde", "k": 63.9, "d": 52.9, "ema50": 49126.1, "ema200": 47667.7, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T16:00:00Z", "maximo": 49438.19, "minimo": 49274.69, "cierre": 49363.49, "rocwma": 0.07, "color": "verde", "k": 73.2, "d": 61.7, "ema50": 49135.4, "ema200": 47684.5, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T17:00:00Z", "maximo": 49456.81, "minimo": 49349.63, "cierre": 49391.54, "rocwma": 0.06, "color": "verde", "k": 87.8, "d": 75.0, "ema50": 49145.4, "ema200": 47701.5, "nivel2": "compra", "nivel3": "compra"},
-   {"abre_utc": "2026-12-26T18:00:00Z", "maximo": 49733.96, "minimo": 49391.53, "cierre": 49633.21, "rocwma": 0.29, "color": "verde", "k": 91.8, "d": 84.3, "ema50": 49164.5, "ema200": 47720.8, "nivel2": "compra", "nivel3": "compra"},
+   {"abre_utc": "2026-12-26T18:00:00Z", "maximo": 49733.96, "minimo": 49391.53, "cierre": 49633.21, "rocwma": 0.29, "color": "verde", "k": 91.8, "d": 84.3, "ema50": 49164.5, "ema200": 47720.7, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T19:00:00Z", "maximo": 49633.21, "minimo": 49391.97, "cierre": 49504.36, "rocwma": 0.26, "color": "verde", "k": 90.3, "d": 90.0, "ema50": 49177.9, "ema200": 47738.5, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T20:00:00Z", "maximo": 49504.35, "minimo": 49318.94, "cierre": 49445.82, "rocwma": 0.12, "color": "verde", "k": 84.1, "d": 88.7, "ema50": 49188.4, "ema200": 47755.5, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-26T21:00:00Z", "maximo": 49450.05, "minimo": 49133.33, "cierre": 49222.98, "rocwma": -0.21, "color": "verde", "k": 64.4, "d": 79.6, "ema50": 49189.7, "ema200": 47770.1, "nivel2": "sin_acuerdo", "nivel3": "compra"},
@@ -122,13 +121,14 @@
    {"abre_utc": "2026-12-27T07:00:00Z", "maximo": 49681.0, "minimo": 49334.52, "cierre": 49610.6, "rocwma": -0.12, "color": "rojo", "k": 53.0, "d": 28.8, "ema50": 49229.8, "ema200": 47916.3, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T08:00:00Z", "maximo": 49897.99, "minimo": 49537.8, "cierre": 49768.82, "rocwma": 0.43, "color": "rojo", "k": 80.8, "d": 51.1, "ema50": 49250.9, "ema200": 47934.7, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T09:00:00Z", "maximo": 49944.57, "minimo": 49675.59, "cierre": 49676.8, "rocwma": 0.67, "color": "verde", "k": 93.2, "d": 75.7, "ema50": 49267.6, "ema200": 47952.1, "nivel2": "compra", "nivel3": "compra"},
-   {"abre_utc": "2026-12-27T10:00:00Z", "maximo": 49873.02, "minimo": 49574.07, "cierre": 49790.9, "rocwma": 0.78, "color": "verde", "k": 92.1, "d": 88.7, "ema50": 49288.1, "ema200": 47970.4, "nivel2": "compra", "nivel3": "compra"},
+   {"abre_utc": "2026-12-27T10:00:00Z", "maximo": 49873.02, "minimo": 49574.07, "cierre": 49790.9, "rocwma": 0.78, "color": "verde", "k": 92.1, "d": 88.7, "ema50": 49288.1, "ema200": 47970.3, "nivel2": "compra", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T11:00:00Z", "maximo": 50228.04, "minimo": 49730.26, "cierre": 50017.82, "rocwma": 1.24, "color": "verde", "k": 92.1, "d": 92.5, "ema50": 49316.7, "ema200": 47990.7, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T12:00:00Z", "maximo": 50030.9, "minimo": 49666.66, "cierre": 49798.47, "rocwma": 1.07, "color": "verde", "k": 86.5, "d": 90.2, "ema50": 49335.6, "ema200": 48008.7, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T13:00:00Z", "maximo": 49907.47, "minimo": 49258.09, "cierre": 49596.53, "rocwma": 0.64, "color": "verde", "k": 65.4, "d": 81.3, "ema50": 49345.9, "ema200": 48024.5, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T14:00:00Z", "maximo": 50145.0, "minimo": 49579.06, "cierre": 49845.65, "rocwma": 0.83, "color": "verde", "k": 52.5, "d": 68.1, "ema50": 49365.5, "ema200": 48042.6, "nivel2": "sin_acuerdo", "nivel3": "compra"},
    {"abre_utc": "2026-12-27T15:00:00Z", "maximo": 49993.43, "minimo": 49761.21, "cierre": 49939.69, "rocwma": 1.0, "color": "verde", "k": 55.2, "d": 57.7, "ema50": 49388.0, "ema200": 48061.5, "nivel2": "sin_acuerdo", "nivel3": "compra"},
-   {"abre_utc": "2026-12-27T16:00:00Z", "maximo": 50042.87, "minimo": 49836.16, "cierre": 49893.84, "rocwma": 1.13, "color": "verde", "k": 65.3, "d": 57.7, "ema50": 49407.8, "ema200": 48079.7, "nivel2": "compra", "nivel3": "compra"}
+   {"abre_utc": "2026-12-27T16:00:00Z", "maximo": 50042.87, "minimo": 49836.16, "cierre": 49893.84, "rocwma": 1.13, "color": "verde", "k": 65.3, "d": 57.7, "ema50": 49407.8, "ema200": 48079.7, "nivel2": "compra", "nivel3": "compra"},
+   {"abre_utc": "2026-12-27T17:00:00Z", "maximo": 50419.29, "minimo": 49861.45, "cierre": 50177.92, "rocwma": 1.66, "color": "verde", "k": 75.4, "d": 65.3, "ema50": 49438.0, "ema200": 48100.6, "nivel2": "compra", "nivel3": "compra"}
   ]
  },
  "donchian": {
